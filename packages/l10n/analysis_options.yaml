@@ -1,0 +1,8 @@
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  exclude:
+    # gen-l10n still emits the deprecated flutter_localizations delegates in
+    # AppLocalizations.localizationsDelegates; apps use material_ui delegates instead.
+    - lib/src/generated/**
+    - build/**

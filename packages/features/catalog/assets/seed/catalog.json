@@ -1,0 +1,25 @@
+{
+  "categories": [
+    {"id": "cleaning", "name_en": "Cleaning", "name_ar": "تنظيف", "icon": "cleaning"},
+    {"id": "plumbing", "name_en": "Plumbing", "name_ar": "سباكة", "icon": "plumbing"},
+    {"id": "electrical", "name_en": "Electrical", "name_ar": "كهرباء", "icon": "electrical"},
+    {"id": "ac", "name_en": "AC repair", "name_ar": "صيانة التكييف", "icon": "ac"},
+    {"id": "moving", "name_en": "Moving", "name_ar": "نقل أثاث", "icon": "moving"},
+    {"id": "delivery", "name_en": "Delivery", "name_ar": "توصيل", "icon": "delivery"}
+  ],
+  "services": [
+    {"id": "s1", "category": "cleaning", "title_en": "Home deep cleaning", "title_ar": "تنظيف شامل للمنزل", "basePrice": 650, "durationMin": 240, "featured": true},
+    {"id": "s2", "category": "cleaning", "title_en": "Sofa and carpet cleaning", "title_ar": "تنظيف كنب وسجاد", "basePrice": 400, "durationMin": 120},
+    {"id": "s3", "category": "cleaning", "title_en": "Kitchen cleaning", "title_ar": "تنظيف المطبخ", "basePrice": 300, "durationMin": 90},
+    {"id": "s4", "category": "plumbing", "title_en": "Leak repair", "title_ar": "إصلاح تسريب", "basePrice": 200, "durationMin": 60, "featured": true},
+    {"id": "s5", "category": "plumbing", "title_en": "Water heater installation", "title_ar": "تركيب سخان مياه", "basePrice": 350, "durationMin": 90},
+    {"id": "s6", "category": "electrical", "title_en": "Light fixture installation", "title_ar": "تركيب إضاءة", "basePrice": 150, "durationMin": 45},
+    {"id": "s7", "category": "electrical", "title_en": "Wiring inspection", "title_ar": "فحص التوصيلات الكهربائية", "basePrice": 250, "durationMin": 60},
+    {"id": "s8", "category": "ac", "title_en": "AC cleaning and service", "title_ar": "تنظيف وصيانة التكييف", "basePrice": 300, "durationMin": 60, "featured": true},
+    {"id": "s9", "category": "ac", "title_en": "AC installation", "title_ar": "تركيب تكييف", "basePrice": 800, "durationMin": 180},
+    {"id": "s10", "category": "moving", "title_en": "Apartment move", "title_ar": "نقل شقة", "basePrice": 2500, "durationMin": 360},
+    {"id": "s11", "category": "moving", "title_en": "Furniture assembly", "title_ar": "تركيب أثاث", "basePrice": 350, "durationMin": 120},
+    {"id": "s12", "category": "delivery", "title_en": "Same-day parcel delivery", "title_ar": "توصيل طرد في نفس اليوم", "basePrice": 80, "durationMin": 120, "featured": true},
+    {"id": "s13", "category": "delivery", "title_en": "Grocery pickup", "title_ar": "توصيل مشتريات البقالة", "basePrice": 60, "durationMin": 60}
+  ]
+}

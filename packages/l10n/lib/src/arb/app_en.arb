@@ -1,0 +1,24 @@
+{
+  "@@locale": "en",
+  "appTitle": "Wasla",
+  "languageToggle": "العربية",
+  "@languageToggle": {"description": "Button that switches to the other language, written in that language."},
+  "homeGreeting": "What do you need today?",
+  "searchHint": "Search services",
+  "categoriesTitle": "Categories",
+  "featuredTitle": "Featured services",
+  "seeAll": "See all",
+  "servicesTitle": "Services",
+  "allCategories": "All",
+  "noResults": "No services match your search.",
+  "loadError": "Couldn't load services.",
+  "retry": "Retry",
+  "durationMinutes": "{minutes} min",
+  "@durationMinutes": {"placeholders": {"minutes": {"type": "int"}}},
+  "priceFrom": "From {price}",
+  "@priceFrom": {
+    "placeholders": {
+      "price": {"type": "num", "format": "currency", "optionalParameters": {"name": "EGP", "decimalDigits": 0}}
+    }
+  }
+}

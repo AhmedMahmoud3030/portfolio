@@ -3,3 +3,6 @@ wasla-design-doc.md
 # FVM Version Cache
 .fvm/
 .dart_tool/
+build/
+coverage/
+.idea/

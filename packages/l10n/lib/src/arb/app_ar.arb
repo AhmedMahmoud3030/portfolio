@@ -1,0 +1,17 @@
+{
+  "@@locale": "ar",
+  "appTitle": "وصلة",
+  "languageToggle": "English",
+  "homeGreeting": "ماذا تحتاج اليوم؟",
+  "searchHint": "ابحث عن خدمة",
+  "categoriesTitle": "الفئات",
+  "featuredTitle": "خدمات مميزة",
+  "seeAll": "عرض الكل",
+  "servicesTitle": "الخدمات",
+  "allCategories": "الكل",
+  "noResults": "لا توجد خدمات مطابقة لبحثك.",
+  "loadError": "تعذّر تحميل الخدمات.",
+  "retry": "إعادة المحاولة",
+  "durationMinutes": "{minutes} دقيقة",
+  "priceFrom": "يبدأ من {price}"
+}

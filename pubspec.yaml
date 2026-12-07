@@ -2,8 +2,12 @@ name: wasla_workspace
 publish_to: none
 environment:
   sdk: ^3.14.0
-# Add globs (apps/*, packages/*, packages/features/*) once those folders exist; pub rejects globs that match nothing.
-workspace: []
+workspace:
+  - apps/customer_app
+  - packages/core
+  - packages/design_system
+  - packages/l10n
+  - packages/features/catalog
 dev_dependencies:
   melos: ^8.2.2
 
@@ -11,4 +15,4 @@ melos:
   sdkPath: .fvm/flutter_sdk
   scripts:
     analyze: melos exec -- flutter analyze
-    test: melos exec --dir-exists=test -- flutter test
+    test: melos exec --dir-exists=test -- flutter test --coverage
